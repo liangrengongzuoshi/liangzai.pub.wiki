@@ -1,1 +1,1 @@
-Welcome to the liangren.com wiki!
+#### Welcome to the liangzai.pub wiki!
